@@ -1,5 +1,7 @@
 <img src="./imgs/banner.png" alt="Myriam Hamam — Software Engineering student, MIU '27" width="100%" />
 
+<img src="./imgs/terminal.svg" alt="Terminal: Myriam Hamam — Software Engineering student, backend focus" width="100%" />
+
 ### Myriam Hamam
 
 Software Engineering student at Misr International University (BSc CS, graduating 2027), focused on **backend development** with C#/.NET and Java, plus full-stack and cloud fundamentals.
